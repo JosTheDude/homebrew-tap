@@ -1,6 +1,6 @@
 cask "twenty" do
-  version "1.5.0"
-  sha256 "b46d3b0d0290a76debef46319aa994ed91046c3d662bd04dc279b0dde33fc953"
+  version "1.6.0"
+  sha256 "b2f2fcfa285007cd64296c11cd7dbed68bb14d3dd66cb692f18f5ec05a0b93c2"
 
   url "https://github.com/JosTheDude/twenty/releases/download/v#{version}/Twenty-#{version}.zip"
   name "Twenty"
