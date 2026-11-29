@@ -1,0 +1,11 @@
+# JosTheDude's Homebrew tap
+
+```sh
+brew install --cask josthedude/tap/twenty
+```
+
+| Cask | What it is |
+| --- | --- |
+| [`twenty`](https://github.com/JosTheDude/twenty) | Menu bar reminder for the 20-20-20 eye break rule |
+
+Casks here are updated automatically when a new release is tagged.
