@@ -1,7 +1,7 @@
 # JosTheDude's Homebrew tap
 
 ```sh
-brew install --cask josthedude/tap/twenty
+brew install --cask JosTheDude/tap/twenty
 ```
 
 | Cask | What it is |
