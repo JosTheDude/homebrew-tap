@@ -1,6 +1,6 @@
 cask "tailguard" do
-  version "0.1.2"
-  sha256 "f83595b5d354a8c41fceafd6d614cdca5a023746014b9514c2d482ae4bd1fcf5"
+  version "0.1.3"
+  sha256 "52169e45c6cd46e535d732fe0fee9ab251819952d872e33118c5c81300e71e97"
 
   url "https://github.com/JosTheDude/tailguard/releases/download/v#{version}/Tailguard-#{version}.zip"
   name "Tailguard"
