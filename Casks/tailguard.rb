@@ -1,10 +1,10 @@
 cask "tailguard" do
-  version "0.1.3"
-  sha256 "52169e45c6cd46e535d732fe0fee9ab251819952d872e33118c5c81300e71e97"
+  version "0.2.0"
+  sha256 "d257c5ddc0f0bf366fa100cbe84ff513c9fa0bb370b0873f6764b36eee4a535a"
 
   url "https://github.com/JosTheDude/tailguard/releases/download/v#{version}/Tailguard-#{version}.zip"
   name "Tailguard"
-  desc "Run Tailscale and Windscribe together from the menu bar"
+  desc "Run Tailscale alongside your other VPNs from the menu bar"
   homepage "https://github.com/JosTheDude/tailguard"
 
   livecheck do
@@ -34,7 +34,7 @@ cask "tailguard" do
       trash:  "~/Library/Preferences/io.github.josthedude.Tailguard.plist"
 
   caveats <<~EOS
-    Before uninstalling, choose Diagnostics > Uninstall Helper in the app,
+    Before uninstalling, choose Settings > Helper > Uninstall in the app,
     or use: brew uninstall --zap tailguard
   EOS
 end
