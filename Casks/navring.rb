@@ -1,6 +1,6 @@
 cask "navring" do
-  version "0.1.0"
-  sha256 "6b2c810abbf3c611b51bbce6e0809f402e773879339f5a4cf4b687b070a9be8b"
+  version "0.1.1"
+  sha256 "346079ba5bd5a4e7e6a0ce5113a1e32caedc0bbb4353406a7c86c1513c60cb9c"
 
   url "https://github.com/JosTheDude/navring/releases/download/v#{version}/Navring-#{version}.zip"
   name "Navring"
@@ -12,6 +12,7 @@ cask "navring" do
     strategy :github_latest
   end
 
+  conflicts_with cask: "navring@beta"
   depends_on macos: :sonoma
 
   app "Navring.app"
