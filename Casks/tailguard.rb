@@ -1,6 +1,6 @@
 cask "tailguard" do
-  version "0.3.1"
-  sha256 "e48b6604d5c5db5135a16af5eff50701f44d3d2958175af87d9425f782527dd1"
+  version "0.4.0"
+  sha256 "8da5c28839a2b5fa8dd65ca3a47c970d8376589b6fb87e3438413a15a4e53f9e"
 
   url "https://github.com/JosTheDude/tailguard/releases/download/v#{version}/Tailguard-#{version}.zip"
   name "Tailguard"
@@ -12,6 +12,7 @@ cask "tailguard" do
     strategy :github_latest
   end
 
+  conflicts_with cask: "tailguard@beta"
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
