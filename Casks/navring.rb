@@ -1,6 +1,6 @@
 cask "navring" do
-  version "0.2.1"
-  sha256 "62ae53c20ed345dafbbcd27c6918c620677d6622bf396556f48d2d91492513f5"
+  version "0.2.2"
+  sha256 "9af6f7ba9914130d9826c806a999249201d4070d10a7349bed08ba2e672b1cd1"
 
   url "https://github.com/JosTheDude/navring/releases/download/v#{version}/Navring-#{version}.zip"
   name "Navring"
